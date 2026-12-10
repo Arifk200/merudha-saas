@@ -496,12 +496,12 @@ h3 { font-size: 1.25rem; line-height: 1.2; }
 .m-callout { margin-top: 12px; padding: 10px 12px; border-left: 3px solid var(--c); background: color-mix(in srgb, var(--c) 7%, #fff); border-radius: 0 6px 6px 0; color: var(--slate); }
 .m-callout b { color: var(--ink); }
 
-/* Victa */
-.m-victa { min-width: 640px; background: #FBFAF8; }
+/* Vista */
+.m-vista { min-width: 640px; background: #FBFAF8; }
 .m-portal-top { display: flex; align-items: center; gap: 10px; padding: 11px 18px; background: #fff; border-bottom: 1px solid var(--line); }
 .m-brandmark { width: 22px; height: 22px; background: var(--c); color: #fff; border-radius: 5px; display: grid; place-items: center; font-weight: 700; font-size: 12px; }
 .m-portal-body { display: grid; grid-template-columns: 1fr 270px; gap: 22px; padding: 20px 18px 22px; }
-.m-victa h4 { margin-bottom: 16px; font-size: 18px; }
+.m-vista h4 { margin-bottom: 16px; font-size: 18px; }
 .m-bigprog { display: flex; align-items: center; gap: 16px; margin-bottom: 14px; padding: 14px 16px; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
 .m-bigprog-n { font-family: var(--font-head); font-size: 34px; font-weight: 600; letter-spacing: -0.03em; line-height: 1; }
 .m-bigprog-t { flex: 1; display: grid; gap: 7px; }
@@ -745,7 +745,7 @@ h3 { letter-spacing: -0.02em; }
 .cc-trail footer i { flex: 1; height: 5px; background: var(--line); border-radius: 3px; overflow: hidden; }
 .cc-trail footer i b { display: block; height: 100%; background: var(--c); }
 .cc-trail footer span b { color: var(--ink); }
-.cc-victa { right: 0; top: 120px; width: 290px; z-index: 3; }
+.cc-vista { right: 0; top: 120px; width: 290px; z-index: 3; }
 .cc-big { display: flex; align-items: center; gap: 14px; padding: 12px 14px; background: var(--canvas); border: 1px solid var(--line); border-radius: 9px; margin-bottom: 10px; }
 .cc-big > span { font-family: var(--font-head); font-size: 32px; font-weight: 600; letter-spacing: -0.03em; line-height: 1; }
 .cc-big > span small { display: inline; font-size: 16px; color: var(--slate); }

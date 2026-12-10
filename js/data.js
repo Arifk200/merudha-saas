@@ -3,7 +3,7 @@
   const ICONS = {
     trail: '<rect x="4" y="4.5" width="4.5" height="15" rx="1"/><rect x="10" y="4.5" width="4.5" height="9" rx="1"/><rect x="16" y="4.5" width="4" height="12" rx="1"/>',
     slate: '<path d="M7 3.5h7l4 4v13H7z"/><path d="M14 3.5v4h4M9.6 12h6M9.6 15.5h6"/>',
-    victa: '<rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M3.5 9.5h17M7 14.5h5"/>',
+    vista: '<rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M3.5 9.5h17M7 14.5h5"/>',
     echo: '<path d="M5 5.5h14v10h-8l-4 3.5v-3.5H5z"/>',
     summit: '<path d="M3 19l6.5-11 3.5 6 2-3 6 8z"/>',
     relay: '<rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="M4 7.5l8 6 8-6"/>',
@@ -14,7 +14,7 @@
   const FAMILIES = [
     { id: 'work', label: 'Work & Docs', items: ['trail', 'slate'] },
     { id: 'comm', label: 'Communication', items: ['echo', 'summit', 'relay'] },
-    { id: 'biz', label: 'Clients & Finance', items: ['victa', 'ledge'] }
+    { id: 'biz', label: 'Clients & Finance', items: ['vista', 'ledge'] }
   ];
 
   const PRODUCTS = {
@@ -29,7 +29,7 @@
       useCases: [
         { who: 'Engineering manager', t: 'Running a two-week sprint', d: 'Plan from a groomed backlog, set capacity per person, and watch the burndown without exporting anything into a spreadsheet.' },
         { who: 'Support engineer', t: 'Working a bug queue', d: 'Bugs reported in a Relay shared inbox become Trail issues with the original email attached. The reporter hears back when it closes.' },
-        { who: 'Project lead', t: 'Keeping a client project honest', d: 'Mark milestones as client-visible and they show up in the Victa portal on their own. Internal tasks stay internal.' }
+        { who: 'Project lead', t: 'Keeping a client project honest', d: 'Mark milestones as client-visible and they show up in the Vista portal on their own. Internal tasks stay internal.' }
       ],
       capabilities: [
         { t: 'Boards that fit your process', d: 'Kanban, list and timeline views over the same issues. Rename columns, set WIP limits, hide what you don’t use.' },
@@ -41,7 +41,7 @@
       ],
       connects: [
         { to: 'slate', d: 'Link an issue to the spec it came from. When the spec changes, linked issues are flagged for review.' },
-        { to: 'victa', d: 'Client-visible milestones publish to the portal automatically. Clients see progress, never your backlog.' },
+        { to: 'vista', d: 'Client-visible milestones publish to the portal automatically. Clients see progress, never your backlog.' },
         { to: 'ledge', d: 'Tracked time and fixed-fee milestones flow into draft invoices.' },
         { to: 'echo', d: 'Every project has a channel and every card has a thread. Turn a message into an issue in one click.' }
       ]
@@ -62,7 +62,7 @@
       capabilities: [
         { t: 'Structured pages & templates', d: 'Start from an SOP, RFC, meeting-notes or runbook template. Your own templates are one click away.' },
         { t: 'Owners and review dates', d: 'Every page has a person responsible. Stale pages surface in a weekly digest, not in an incident.' },
-        { t: 'Linked specs', d: 'Embed live Trail issues, Ledge totals or Victa milestones. The doc updates when the work does.' },
+        { t: 'Linked specs', d: 'Embed live Trail issues, Ledge totals or Vista milestones. The doc updates when the work does.' },
         { t: 'Approvals & version history', d: 'Request a review, track who signed off, restore any previous version.' },
         { t: 'Permissions per space', d: 'Open to everyone, limited to a team, or shared with one client. Inherited by default, overridable when needed.' },
         { t: 'Search across the suite', d: 'Find a clause in an SOP, a thread in Echo or an invoice from the same search box.' }
@@ -71,20 +71,20 @@
         { to: 'trail', d: 'Specs embed live issues; issues link back to their spec.' },
         { to: 'summit', d: 'Meeting notes and decisions land in Slate as pages, with action items already assigned.' },
         { to: 'echo', d: 'Pin a page to a channel, or turn a long thread into a page when the discussion settles.' },
-        { to: 'victa', d: 'Publish selected pages to a client portal as documentation, kept separate from internal notes.' }
+        { to: 'vista', d: 'Publish selected pages to a client portal as documentation, kept separate from internal notes.' }
       ]
     },
-    victa: {
-      id: 'victa', name: 'Victa', family: 'biz', color: '#B25B3A',
+    vista: {
+      id: 'vista', name: 'Vista', family: 'biz', color: '#B25B3A',
       short: 'Branded client portal for live tasks',
       line: 'A portal your clients will actually open.',
       replaces: 'Status-update emails and shared spreadsheets',
       caps: ['Your logo, colours & domain', 'Live milestones from Trail', 'Approvals with an audit trail'],
       h1: 'Give clients a window into the work, not another thing to chase.',
-      lead: 'Victa is a branded portal where clients see live progress, approve deliverables and leave comments. It reads from your real project, so nobody writes a Friday status email again.',
+      lead: 'Vista is a branded portal where clients see live progress, approve deliverables and leave comments. It reads from your real project, so nobody writes a Friday status email again.',
       useCases: [
         { who: 'Agency account lead', t: 'Replacing the weekly status email', d: 'Clients open the portal and see what shipped, what’s next and what’s waiting on them. You stop copying updates out of three tools.' },
-        { who: 'Consultant', t: 'Getting approvals in writing', d: 'Share a deliverable, the client clicks Approve, and Victa keeps the timestamp and version. Easy to point to later.' },
+        { who: 'Consultant', t: 'Getting approvals in writing', d: 'Share a deliverable, the client clicks Approve, and Vista keeps the timestamp and version. Easy to point to later.' },
         { who: 'Customer success manager', t: 'Onboarding a new customer', d: 'A checklist the customer can tick too, with files, training dates and the people they should know.' }
       ],
       capabilities: [
@@ -116,7 +116,7 @@
         { who: 'Team lead', t: 'Catching up after a week off', d: 'Open the project, see a day-by-day digest of threads that touched your work. Unread counts per project, not per everything.' }
       ],
       capabilities: [
-        { t: 'Project channels', d: 'Created automatically when a Trail project or Victa client starts. Members follow the project roster.' },
+        { t: 'Project channels', d: 'Created automatically when a Trail project or Vista client starts. Members follow the project roster.' },
         { t: 'Threads on tasks and pages', d: 'Discuss a Trail card or Slate page in context. Messages show up in both places.' },
         { t: 'Messages become work', d: 'Turn any message into a task, or a long discussion into a Slate page, without copy and paste.' },
         { t: 'Huddles', d: 'Start a quick audio call from any channel. Escalate to a Summit meeting when it needs more people.' },
@@ -140,7 +140,7 @@
       lead: 'Summit handles the call itself: clear video and audio, screen sharing, recordings. Then it hands you what actually matters: notes, decisions and action items already assigned in Trail.',
       useCases: [
         { who: 'Product team', t: 'Weekly planning', d: 'Open the agenda from Slate, review live Trail issues on screen, and leave with updated priorities rather than a to-do to “update the board later”.' },
-        { who: 'Sales & success', t: 'Client calls with context', d: 'Join from a Victa project and see the latest status beside the video. Guests join with a link, no account needed.' },
+        { who: 'Sales & success', t: 'Client calls with context', d: 'Join from a Vista project and see the latest status beside the video. Guests join with a link, no account needed.' },
         { who: 'Leadership', t: 'All-hands that people can catch up on', d: 'Record and transcribe, then share a summary page for the people who couldn’t join.' }
       ],
       capabilities: [
@@ -155,7 +155,7 @@
         { to: 'trail', d: 'Action items become draft issues, assigned and linked to the meeting.' },
         { to: 'slate', d: 'Agendas come from Slate; notes and decisions go back as a page.' },
         { to: 'echo', d: 'Start from a huddle in a channel. Chat stays visible during the call.' },
-        { to: 'victa', d: 'Join a client call from the project and share the live portal view.' }
+        { to: 'vista', d: 'Join a client call from the project and share the live portal view.' }
       ]
     },
     relay: {
@@ -183,7 +183,7 @@
         { to: 'echo', d: 'Forward or discuss any conversation in a project channel. Replies still send from Relay.' },
         { to: 'trail', d: 'Create an issue from an email with the thread attached and the customer kept in the loop.' },
         { to: 'ledge', d: 'Invoice emails send from Relay and replies are filed against the invoice.' },
-        { to: 'victa', d: 'Draft a client update from the current portal status instead of starting from blank.' }
+        { to: 'vista', d: 'Draft a client update from the current portal status instead of starting from blank.' }
       ]
     },
     ledge: {
@@ -193,7 +193,7 @@
       replaces: 'Invoicing and expense tools',
       caps: ['Invoices from tracked time', 'Recurring & milestone billing', 'Aging & cash-flow reports'],
       h1: 'Invoicing that has already seen the project.',
-      lead: 'Ledge builds invoices from the work your team logged in Trail, sends them from Relay and lets clients pay from Victa. Finance gets clean numbers; nobody retypes hours at month end.',
+      lead: 'Ledge builds invoices from the work your team logged in Trail, sends them from Relay and lets clients pay from Vista. Finance gets clean numbers; nobody retypes hours at month end.',
       useCases: [
         { who: 'Agency owner', t: 'Billing a retainer', d: 'Set a monthly amount, add overage from tracked time, and send. Ledge reminds clients politely, on a schedule you choose.' },
         { who: 'Freelance studio', t: 'Milestone invoicing', d: 'Mark a Trail milestone done and the matching invoice is drafted for your review, with the milestone linked.' },
@@ -209,14 +209,14 @@
       ],
       connects: [
         { to: 'trail', d: 'Tracked time and milestones become invoice lines.' },
-        { to: 'victa', d: 'Clients see invoices beside the work and can pay from the portal.' },
+        { to: 'vista', d: 'Clients see invoices beside the work and can pay from the portal.' },
         { to: 'relay', d: 'Invoices go out through Relay. Replies are filed on the invoice.' },
         { to: 'slate', d: 'Embed live totals in a budget page that never goes stale.' }
       ]
     }
   };
 
-  const ORDER = ['trail', 'slate', 'victa', 'echo', 'summit', 'relay', 'ledge'];
+  const ORDER = ['trail', 'slate', 'vista', 'echo', 'summit', 'relay', 'ledge'];
 
   const WORKFLOWS = [
     {
@@ -226,8 +226,8 @@
         { p: 'echo', t: 'The team talks it through', d: 'Dana forwards it to the project channel. Design and engineering ask questions in a thread, not in four DMs.', note: 'Original email visible in the thread' },
         { p: 'slate', t: 'It gets scoped on a page', d: 'The decision is written up as a short spec with acceptance criteria. Review requested, approved by Tom.', note: 'Spec linked to the thread' },
         { p: 'trail', t: 'Work is planned and tracked', d: 'Three issues are created from the spec and land in Sprint 14. Time is logged as people work.', note: 'Issues link back to the spec' },
-        { p: 'victa', t: 'The client sees progress live', d: 'The milestone is marked client-visible. The client watches it move and approves the final design in the portal.', note: 'Approval timestamp kept' },
-        { p: 'ledge', t: 'The invoice drafts itself', d: 'Approved milestone plus logged hours produce a draft invoice. One review, one click to send. Replies file themselves.', note: 'Sent from Relay, payable in Victa' }
+        { p: 'vista', t: 'The client sees progress live', d: 'The milestone is marked client-visible. The client watches it move and approves the final design in the portal.', note: 'Approval timestamp kept' },
+        { p: 'ledge', t: 'The invoice drafts itself', d: 'Approved milestone plus logged hours produce a draft invoice. One review, one click to send. Replies file themselves.', note: 'Sent from Relay, payable in Vista' }
       ]
     },
     {
@@ -238,7 +238,7 @@
         { p: 'slate', t: 'Decisions are recorded', d: 'The summary lands as a page with decisions, open questions and owners, linked to the meeting.', note: 'Searchable across the suite' },
         { p: 'trail', t: 'Tasks go into the sprint', d: 'Accepted tasks appear in Sprint 15 with owners and estimates. Blocked items are flagged.', note: 'Capacity checked automatically' },
         { p: 'echo', t: 'The release channel stays current', d: 'Merge and QA updates post to the project channel. Questions are answered on the card, where the next person will look.', note: 'Threads follow the card' },
-        { p: 'victa', t: 'Stakeholders follow along', d: 'A read-only portal shows the release milestone and notes for leadership and early customers.', note: 'No status meeting needed' }
+        { p: 'vista', t: 'Stakeholders follow along', d: 'A read-only portal shows the release milestone and notes for leadership and early customers.', note: 'No status meeting needed' }
       ]
     },
     {
@@ -247,7 +247,7 @@
         { p: 'trail', t: 'Time has been logged all month', d: 'Team members log hours on the issues they work. Overage beyond the retainer is flagged as it happens.', note: 'No month-end timesheet scramble' },
         { p: 'ledge', t: 'Ledge drafts the invoices', d: 'On the 28th, a draft for each retainer client appears: base fee plus overage, with the work itemised.', note: 'Finance reviews before sending' },
         { p: 'relay', t: 'Invoices go out from billing@', d: 'Each is sent from the shared billing inbox with the right template. Replies are filed against the invoice.', note: 'Questions get an owner' },
-        { p: 'victa', t: 'Clients pay from the portal', d: 'The invoice sits next to the month’s delivered work. Card or bank transfer, reconciled automatically.', note: 'Fewer “what is this for?” emails' },
+        { p: 'vista', t: 'Clients pay from the portal', d: 'The invoice sits next to the month’s delivered work. Card or bank transfer, reconciled automatically.', note: 'Fewer “what is this for?” emails' },
         { p: 'echo', t: 'The team hears about it', d: 'A payment posts to the finance channel. Overdue ones surface in a Monday digest instead of someone’s memory.', note: 'Quiet by default' }
       ]
     }
@@ -269,9 +269,9 @@
     {
       id: 'email', tab: 'Email', from: 'relay',
       prompt: 'Draft a reply to Harbor & Pine using the latest project status.',
-      lead: 'I’ve drafted a reply from the current Victa portal. It hasn’t been sent.',
+      lead: 'I’ve drafted a reply from the current Vista portal. It hasn’t been sent.',
       draft: 'Hi Marcus, quick update: homepage copy is approved and design is 70% through review. We’re waiting on your sign-off for the product photography (the request is in your portal). If it’s approved by Thursday, we’re still on track for the 21st.',
-      sources: ['Victa · Harbor & Pine relaunch', 'Trail · Milestone 3'],
+      sources: ['Vista · Harbor & Pine relaunch', 'Trail · Milestone 3'],
       foot: 'Tone matched to your previous replies in this thread.'
     },
     {
@@ -329,7 +329,7 @@
       head: 'One thread of truth from enquiry to invoice.',
       text: 'Agencies live between clients and delivery. Merudha lets clients see real progress while the team stays focused, then turns the work done into the invoice.',
       tools: [
-        ['victa', 'Branded client portals with live milestones and approvals'],
+        ['vista', 'Branded client portals with live milestones and approvals'],
         ['trail', 'Delivery boards and time tracking per project'],
         ['relay', 'Shared inboxes for hello@ and per-client addresses'],
         ['ledge', 'Retainers, milestones and aging by client'],
@@ -366,19 +366,19 @@
   ];
 
   const QUOTES = [
-    { q: 'We used to write the Friday status email by copying from three places. Now clients open the portal and we just… don’t. That’s eight hours a month back.', n: 'Anika Rao', r: 'Operations lead, Fernhill Studio', p: 'victa' },
+    { q: 'We used to write the Friday status email by copying from three places. Now clients open the portal and we just… don’t. That’s eight hours a month back.', n: 'Anika Rao', r: 'Operations lead, Fernhill Studio', p: 'vista' },
     { q: 'The first time I saw an invoice draft itself from logged hours I assumed it was wrong. It was right. It’s been right every month since.', n: 'Tom Adeyemi', r: 'Finance manager, Oakline Group', p: 'ledge' },
     { q: 'Linking specs to live tickets sounds minor. It changed how we write specs: they stay alive, because they’re visibly attached to the work.', n: 'Lucía Fernández', r: 'Head of product, Brightwater', p: 'slate' }
   ];
 
   const PRICING = {
     tiers: [
-      { id: 'free', name: 'Starter', m: 0, a: 0, unit: 'for up to 5 people', blurb: 'Try the whole suite with a small team.', feats: ['All 7 products, with generous limits', '5 GB storage per workspace', '1 client portal in Victa', 'Migoi: 30 requests a month', 'Community support'], cta: 'Start free' },
-      { id: 'team', name: 'Team', m: 14, a: 12, unit: 'per person / month', blurb: 'For teams running real projects every day.', feats: ['Everything in Starter, without limits', '100 GB storage per person', 'Unlimited client portals and guests', 'Custom domain for Relay & Victa', 'Migoi included, fair-use', 'Email support, next business day'], cta: 'Start 14-day trial', featured: true },
+      { id: 'free', name: 'Starter', m: 0, a: 0, unit: 'for up to 5 people', blurb: 'Try the whole suite with a small team.', feats: ['All 7 products, with generous limits', '5 GB storage per workspace', '1 client portal in Vista', 'Migoi: 30 requests a month', 'Community support'], cta: 'Start free' },
+      { id: 'team', name: 'Team', m: 14, a: 12, unit: 'per person / month', blurb: 'For teams running real projects every day.', feats: ['Everything in Starter, without limits', '100 GB storage per person', 'Unlimited client portals and guests', 'Custom domain for Relay & Vista', 'Migoi included, fair-use', 'Email support, next business day'], cta: 'Start 14-day trial', featured: true },
       { id: 'biz', name: 'Business', m: 26, a: 22, unit: 'per person / month', blurb: 'For companies that need control and reporting.', feats: ['Everything in Team', 'Single sign-on and SCIM provisioning', 'Audit log and data retention rules', 'Advanced permissions & approvals', 'Portfolio reporting across projects', 'Priority support with a named contact'], cta: 'Talk to us' },
       { id: 'ent', name: 'Enterprise', custom: true, unit: 'annual agreement', blurb: 'For larger organisations with specific requirements.', feats: ['Everything in Business', 'Regional data hosting', 'Custom contracts and security review', 'Dedicated onboarding and migration help', 'Uptime commitment in writing'], cta: 'Contact sales' }
     ],
-    single: { trail: [5, 4], slate: [5, 4], victa: [8, 7], echo: [4, 3], summit: [6, 5], relay: [6, 5], ledge: [9, 8] }
+    single: { trail: [5, 4], slate: [5, 4], vista: [8, 7], echo: [4, 3], summit: [6, 5], relay: [6, 5], ledge: [9, 8] }
   };
 
   window.MERUDHA = { ICONS, FAMILIES, PRODUCTS, ORDER, WORKFLOWS, AI_EXAMPLES, TEAMS, QUOTES, PRICING };

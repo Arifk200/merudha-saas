@@ -66,9 +66,9 @@
     const { av } = window.Mockups;
     const tag = (t, c) => `<span class="m-tag" style="--c:${c}">${t}</span>`;
     const rows = [
-      ['TRL-231', 'Checkout redesign', 'Portal', 'victa', 'SA', 0, 'prog', 'In progress'],
+      ['TRL-231', 'Checkout redesign', 'Portal', 'vista', 'SA', 0, 'prog', 'In progress'],
       ['TRL-247', 'Replace pricing hero photo', 'Content', 'slate', 'PN', 1, 'todo', 'To do'],
-      ['TRL-219', 'Portal approval emails', 'Portal', 'victa', 'TA', 3, 'rev', 'In review'],
+      ['TRL-219', 'Portal approval emails', 'Portal', 'vista', 'TA', 3, 'rev', 'In review'],
       ['TRL-208', 'Pricing page copy', 'Content', 'slate', 'PN', 1, 'done', 'Done']
     ].map(r => `<li><span class="cc-s is-${r[6]}" title="${r[7]}"></span><span class="m-id num">${r[0]}</span><span class="cc-t">${r[1]}</span>${tag(r[2], P(r[3]).color)}${av(r[4], r[5])}</li>`).join('');
     return `
@@ -86,8 +86,8 @@
         <span class="cc-link"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Became <b class="num">TRL-247</b></span>
       </article>
 
-      <article class="cc cc-victa" style="--c:${P('victa').color}">
-        <header><span class="cc-ico">${badge('victa', 'sm')}</span><div><b>Client portal</b><small>harbor-pine.northwind.studio</small></div></header>
+      <article class="cc cc-vista" style="--c:${P('vista').color}">
+        <header><span class="cc-ico">${badge('vista', 'sm')}</span><div><b>Client portal</b><small>harbor-pine.northwind.studio</small></div></header>
         <div class="cc-big"><span class="num">68<small>%</small></span><div><b>Website relaunch</b><small>On track for 21 April</small></div></div>
         <div class="cc-ask"><div><b>Homepage design v3</b><small>Waiting on Marcus</small></div><span class="cc-btn">Approve</span></div>
         <span class="cc-link">Live from Trail · milestone 3</span>
@@ -106,7 +106,7 @@
   }
 
   function home() {
-    const METRIC = { trail: 'Sprint 14 · 51% done', slate: '3 pages due for review', victa: '1 approval waiting', echo: '5 unread in 2 projects', summit: 'Roadmap sync · live now', relay: 'support@ · 2 unread', ledge: '$16,580 outstanding' };
+    const METRIC = { trail: 'Sprint 14 · 51% done', slate: '3 pages due for review', vista: '1 approval waiting', echo: '5 unread in 2 projects', summit: 'Roadmap sync · live now', relay: 'support@ · 2 unread', ledge: '$16,580 outstanding' };
     const cells = ORDER.map(id => `
       <a class="sg-cell" href="${url('products/' + id)}" style="--c:${P(id).color}">
         <div class="sg-top">${badge(id, 'lg')}<span class="sg-go">${arrow(16)}</span></div>
@@ -117,7 +117,7 @@
     const steps = [
       ['relay', 'A request arrives', 'Marcus emails support@. Dana assigns it from the shared inbox.', 'support@ · Assigned: Dana'],
       ['trail', 'The work is planned', 'One click turns the email into TRL-247 in Sprint 14, thread attached.', 'TRL-247 · Sprint 14'],
-      ['victa', 'The client sees progress', 'The milestone shows in their portal. They approve in a click.', 'Approved · 12 Mar, 10:42'],
+      ['vista', 'The client sees progress', 'The milestone shows in their portal. They approve in a click.', 'Approved · 12 Mar, 10:42'],
       ['ledge', 'The invoice drafts itself', 'The approved milestone plus logged hours become a draft invoice.', 'INV-1052 · $3,600.00']
     ].map((s, i) => `
       <li style="--c:${P(s[0]).color}">
@@ -171,7 +171,7 @@
           <h2>Not seven tools that happen to share a logo.</h2>
           <p class="trust-lede">Every Merudha product sits on the same foundations, so access, search and billing work the same way everywhere, with nothing to connect or keep in sync.</p>
           <ul class="trust-points">
-            <li><span class="tp-n num">01</span><div><b>Set access once.</b> A client who sees a milestone in Victa can’t see the Trail board behind it.</div></li>
+            <li><span class="tp-n num">01</span><div><b>Set access once.</b> A client who sees a milestone in Vista can’t see the Trail board behind it.</div></li>
             <li><span class="tp-n num">02</span><div><b>Search everything.</b> One box finds an SOP clause, a chat message and an invoice, limited to what you’re allowed to open.</div></li>
             <li><span class="tp-n num">03</span><div><b>Take it with you.</b> Export all of it, any time, in open formats.</div></li>
           </ul>
@@ -334,7 +334,7 @@
     const where = {
       trail: 'Spots stalled work and overcommitted sprints; drafts issues from meetings and emails.',
       slate: 'Summarises changes to a page, answers questions from your SOPs and flags stale ones.',
-      victa: 'Writes plain-English portal updates from real milestone progress.',
+      vista: 'Writes plain-English portal updates from real milestone progress.',
       echo: 'Catches you up on a channel and turns a settled thread into a page.',
       summit: 'Transcribes, summarises and proposes action items you can accept or discard.',
       relay: 'Drafts replies in your voice from the linked project status. Never sends on its own.',
@@ -406,7 +406,7 @@
 
     const faq = [
       ['Can I buy just one product?', 'Yes. Every product can be bought on its own, and each has its own page above. When you add a third or fourth, the suite is usually cheaper. The calculator shows when.'],
-      ['What counts as a “person”?', 'Anyone who signs in to your workspace. Clients in Victa, guests in Echo and external attendees in Summit are free and unlimited.'],
+      ['What counts as a “person”?', 'Anyone who signs in to your workspace. Clients in Vista, guests in Echo and external attendees in Summit are free and unlimited.'],
       ['Is Migoi an extra charge?', 'No. It’s included on Team and Business with fair-use limits, and 30 requests a month on Starter. You can switch it off per product.'],
       ['Can we move our existing data in?', 'Yes. We have importers for common task, wiki, email and invoicing tools, and Enterprise plans include hands-on migration help.'],
       ['How does billing work for the suite?', 'One invoice, one payment method, in Ledge. Add or remove people and we prorate automatically.'],
@@ -510,7 +510,7 @@
       key: '<circle cx="8" cy="15" r="4"/><path d="M11 12l8-8M16 7l2.5 2.5"/>'
     };
     const feed = [
-      ['victa', 'Marcus approved Homepage design v3', 'Victa · Harbor & Pine', '2 min'],
+      ['vista', 'Marcus approved Homepage design v3', 'Vista · Harbor & Pine', '2 min'],
       ['ledge', 'INV-1048 paid · $4,750.00', 'Ledge · Harbor & Pine', '1 h'],
       ['trail', 'TRL-247 moved to In review', 'Trail · Sprint 14', '3 h'],
       ['relay', 'New email in support@', 'Relay · Pricing page: photo swap', '4 h']

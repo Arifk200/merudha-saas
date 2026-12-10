@@ -10,8 +10,8 @@
   /* ---------- Trail ---------- */
   const TRAIL_COLS = [
     ['To do', [['TRL-244', 'Export invoices as CSV', 3, 'Billing', 'ledge', 'SA', 0], ['TRL-239', 'Empty states for new workspaces', 2, 'Design', 'echo', 'PN', 1]]],
-    ['In progress', [['TRL-231', 'Checkout redesign', 5, 'Portal', 'victa', 'SA', 0], ['TRL-236', 'Rate-limit the public API', 3, 'Platform', 'trail', 'LF', 2]]],
-    ['In review', [['TRL-219', 'Portal approval emails', 3, 'Portal', 'victa', 'TA', 3], ['TRL-225', 'Fix timezone in sprint dates', 1, 'Bug', 'relay', 'LF', 2]]],
+    ['In progress', [['TRL-231', 'Checkout redesign', 5, 'Portal', 'vista', 'SA', 0], ['TRL-236', 'Rate-limit the public API', 3, 'Platform', 'trail', 'LF', 2]]],
+    ['In review', [['TRL-219', 'Portal approval emails', 3, 'Portal', 'vista', 'TA', 3], ['TRL-225', 'Fix timezone in sprint dates', 1, 'Bug', 'relay', 'LF', 2]]],
     ['Done', [['TRL-201', 'SSO metadata fix', 8, 'Platform', 'trail', 'TA', 3], ['TRL-208', 'Pricing page copy', 2, 'Content', 'slate', 'PN', 1], ['TRL-211', 'Webhook retries', 5, 'Platform', 'trail', 'LF', 2], ['TRL-214', 'Audit log filters', 3, 'Platform', 'trail', 'SA', 0]]]
   ];
   function trail() {
@@ -56,7 +56,7 @@
         <ol class="m-steps">
           <li><label><input type="checkbox" checked> <span>Confirm the signed scope and billing contact</span></label></li>
           <li><label><input type="checkbox" checked> <span>Create the project in Trail from the onboarding template</span></label></li>
-          <li><label><input type="checkbox"> <span>Invite the client to their Victa portal</span></label></li>
+          <li><label><input type="checkbox"> <span>Invite the client to their Vista portal</span></label></li>
           <li><label><input type="checkbox"> <span>Schedule kickoff in Summit and attach the agenda</span></label></li>
         </ol>
         <div class="m-embed">
@@ -69,13 +69,13 @@
     </div>`;
   }
 
-  /* ---------- Victa ---------- */
-  function victa() {
+  /* ---------- Vista ---------- */
+  function vista() {
     const ms = [
       ['Discovery & brief', 'Done', 'done'], ['Homepage design', 'Done', 'done'],
       ['Product page templates', 'In progress · due 18 Mar', 'now'], ['Content migration', 'Starts 19 Mar', 'next'], ['Launch', '21 Apr', 'next']
     ];
-    return `<div class="m m-victa">
+    return `<div class="m m-vista">
       <div class="m-portal-top"><span class="m-brandmark">N</span><b>Northwind Studio</b><span class="m-grow"></span><span class="m-mut">Harbor &amp; Pine · Website relaunch</span>${av('MH', 4)}</div>
       <div class="m-portal-body">
         <div class="m-portal-main">
@@ -89,7 +89,7 @@
             <div class="m-need-b"><div class="m-file">${icon('slate', 14)}<div><b>Homepage design v3</b><span class="m-mut">Shared by Priya · 2 days ago</span></div></div>
               <div class="m-btnrow"><button class="m-btn is-primary" data-approve type="button">Approve</button><button class="m-btn" type="button">Comment</button></div>
             </div>
-            <div class="m-need-ok" hidden>${icon('victa', 14)} Approved just now. Priya has been notified.</div>
+            <div class="m-need-ok" hidden>${icon('vista', 14)} Approved just now. Priya has been notified.</div>
           </div>
           <div class="m-feed"><div class="m-side-h">Recent</div>
             <div class="m-feed-i"><span class="m-dot done"></span>Navigation prototype shipped <span class="m-mut">Tue</span></div>
@@ -214,9 +214,9 @@
     </div>`;
   }
 
-  const FACTORY = { trail, slate, victa, echo, summit, relay, ledge };
+  const FACTORY = { trail, slate, vista, echo, summit, relay, ledge };
   const FRAME_TITLE = {
-    trail: 'Trail · Delivery / Sprint 14', slate: 'Slate · Operations / Support', victa: 'Client portal · harbor-pine.northwind.studio',
+    trail: 'Trail · Delivery / Sprint 14', slate: 'Slate · Operations / Support', vista: 'Client portal · harbor-pine.northwind.studio',
     echo: 'Echo · #harbor-pine-relaunch', summit: 'Summit · Roadmap sync', relay: 'Relay · support@northwind.studio', ledge: 'Ledge · Invoices'
   };
 
@@ -254,7 +254,7 @@
       }
       const ap = e.target.closest('[data-approve]');
       if (ap) {
-        const r = ap.closest('.m-victa');
+        const r = ap.closest('.m-vista');
         r.querySelector('.m-need-b').hidden = true; r.querySelector('.m-need-ok').hidden = false;
         r.querySelector('[data-need-n]').textContent = '0';
         r.querySelector('[data-vprog]').textContent = '74'; r.querySelector('[data-vbar]').style.width = '74%';
