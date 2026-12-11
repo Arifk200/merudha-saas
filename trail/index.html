@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trail — Project management your team will actually use | Merudha</title>
+  <meta name="description" content="Trail is Merudha’s project and task management product. Boards, lists, timelines and workload views, with comments and live progress in one place.">
+  <meta name="theme-color" content="#2463EB">
+  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/ui.css">
+  <link rel="stylesheet" href="../css/fx.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="../css/theme.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-task" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></symbol>
+    <symbol id="i-inbox" viewBox="0 0 24 24"><path d="M3 13l3-8h12l3 8v6H3zM3 13h5l1 3h6l1-3h5"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6a1 1 0 0 1 1-1h5l2 2h8a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15"/><path d="M4 10h16M9 3v4M15 3v4"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="6" width="12" height="12"/><path d="M15 10l6-3v10l-6-3"/></symbol>
+    <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16"/><path d="M3 9h18M9 9v11"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M4 7h15a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h12M16 14h2"/></symbol>
+    <symbol id="i-trail" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M6 15.5v-3a4 4 0 0 1 4-4h4a4 4 0 0 0 4-2"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M11 3l1.8 5.2L18 10l-5.2 1.8L11 17l-1.8-5.2L4 10l5.2-1.8zM18.5 15l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-up-right" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-comment" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+    <symbol id="i-clip" viewBox="0 0 24 24"><path d="M20 11l-8.5 8.5a5 5 0 0 1-7-7L13 4a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L14 7"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-3-7z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14.3a6.5 6.5 0 0 1 3.5 5.7"/></symbol>
+    <symbol id="i-bars" viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-grip" viewBox="0 0 24 24"><path d="M5 5h14M5 12h14M5 19h14"/></symbol>
+    <symbol id="i-in" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9.5 9h3.8v1.7h.1c.5-1 1.9-2 3.9-2 4.1 0 4.7 2.7 4.7 6.2V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21h-4z"/></symbol>
+    <symbol id="i-xsoc" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.9zM16.7 19.2h1.7L7.3 4.7H5.5z"/></symbol>
+    <symbol id="i-yt" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></symbol>
+
+    <symbol id="p-trail" viewBox="0 0 24 24"><path fill-opacity=".4" d="M4 19.5h16a1 1 0 0 0 0-2H4a1 1 0 0 0 0 2z"/><circle cx="6" cy="15" r="2.6"/><circle cx="12" cy="9.5" r="2.6"/><circle cx="18" cy="5.5" r="2.6"/><path fill-opacity=".7" d="M7.4 13l3.2-2.6M13.5 8l3-1.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/></symbol>
+    <symbol id="p-echo" viewBox="0 0 24 24"><path d="M5 4h14a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3h-6.2l-4.3 3.6a.7.7 0 0 1-1.1-.5V17H5a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3z"/><path fill="none" style="stroke:var(--c2)" stroke-opacity=".9" stroke-width="1.7" stroke-linecap="round" d="M7 8.5h10M7 12h6"/></symbol>
+    <symbol id="p-slate" viewBox="0 0 24 24"><path d="M7 2.5h7.2L19.5 8v11a2.5 2.5 0 0 1-2.5 2.5H7A2.5 2.5 0 0 1 4.5 19V5A2.5 2.5 0 0 1 7 2.5z"/><path d="M14.2 2.5V6a2 2 0 0 0 2 2h3.3z"/><path fill="none" style="stroke:var(--c2)" stroke-width="1.7" stroke-linecap="round" d="M8 12.5h8M8 16h5"/></symbol>
+    <symbol id="p-summit" viewBox="0 0 24 24"><rect x="2" y="5.5" width="14" height="13" rx="3.2"/><path fill-opacity=".6" d="M17.5 10.2l3.6-2.6a.8.8 0 0 1 1.3.6v7.6a.8.8 0 0 1-1.3.6l-3.6-2.6z"/><circle cx="9" cy="12" r="2.2" style="fill:var(--c2)" fill-opacity=".9"/></symbol>
+    <symbol id="p-vista" viewBox="0 0 24 24"><rect x="2.5" y="3.5" width="19" height="17" rx="3"/><path style="fill:var(--c2)" fill-opacity=".85" d="M5 6.2h14v1.6H5z"/><rect x="5" y="10" width="8" height="7.5" rx="1.4" style="fill:var(--c2)" fill-opacity=".9"/><rect x="14.5" y="10" width="4.5" height="3.2" rx="1.1" style="fill:var(--c2)" fill-opacity=".55"/><rect x="14.5" y="14.3" width="4.5" height="3.2" rx="1.1" style="fill:var(--c2)" fill-opacity=".55"/></symbol>
+    <symbol id="p-relay" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path fill="none" style="stroke:var(--c2)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4.5 8.5l7.5 5.2 7.5-5.2"/></symbol>
+    <symbol id="p-ledge" viewBox="0 0 24 24"><path fill-opacity=".55" d="M4.5 5.5h13a1.5 1.5 0 0 1 0 3h-13z"/><path d="M3 8.5a2.5 2.5 0 0 1 2.5-2.5H19a2.5 2.5 0 0 1 2.5 2.5v9A2.5 2.5 0 0 1 19 20H5.5A2.5 2.5 0 0 1 3 17.5z"/><circle cx="17" cy="13" r="1.9" style="fill:var(--c2)"/></symbol>
+    <symbol id="p-migoi" viewBox="0 0 24 24"><path d="M10 2.5c.5 4.6 2.9 7 7.5 7.5-4.6.5-7 2.9-7.5 7.5-.5-4.6-2.9-7-7.5-7.5 4.6-.5 7-2.9 7.5-7.5z"/><path fill-opacity=".7" d="M18.2 14c.3 2.4 1.5 3.6 3.8 3.9-2.3.3-3.5 1.5-3.8 3.9-.3-2.4-1.5-3.6-3.8-3.9 2.3-.3 3.5-1.5 3.8-3.9z"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="header" data-header>
+  <div class="container header__row">
+    <a class="brand" href="../index.html" aria-label="Merudha home"><img src="../assets/logo.svg" alt="Merudha" width="140" height="39"></a>
+
+    <nav class="nav" aria-label="Primary" data-nav>
+      <a class="nav__link" href="../index.html" >Home</a>
+      <div class="nav__item" data-mega>
+        <a class="nav__link" href="../products/index.html"  aria-expanded="false" aria-controls="mega" data-mega-toggle>Products <svg class="ico"><use href="#i-down"/></svg></a>
+        <div class="mega" id="mega">
+          <div class="container mega__in">
+            <a class="mega__feature" href="../trail/index.html">
+              <span class="badge badge--live">Available now</span>
+              <span class="pico pico--lg" data-p="trail"><svg class="ico"><use href="#p-trail"/></svg></span>
+              <b>Trail</b>
+              <span>Project &amp; task management. Boards, lists, timelines and workload in one place.</span>
+              <em>Explore Trail <svg class="ico"><use href="#i-arrow"/></svg></em>
+            </a>
+            <div class="mega__col">
+              <p class="mega__h">More from Merudha</p>
+              <ul class="mega__grid">
+                <li><a href="../echo/index.html"><span class="pico" data-p="echo"><svg class="ico"><use href="#p-echo"/></svg></span><span><b>Echo</b>Team chat</span></a></li>
+                <li><a href="../slate/index.html"><span class="pico" data-p="slate"><svg class="ico"><use href="#p-slate"/></svg></span><span><b>Slate</b>Work &amp; documents</span></a></li>
+                <li><a href="../summit/index.html"><span class="pico" data-p="summit"><svg class="ico"><use href="#p-summit"/></svg></span><span><b>Summit</b>Video meetings</span></a></li>
+                <li><a href="../vista/index.html"><span class="pico" data-p="vista"><svg class="ico"><use href="#p-vista"/></svg></span><span><b>Vista</b>Client workspace</span></a></li>
+                <li><a href="../relay/index.html"><span class="pico" data-p="relay"><svg class="ico"><use href="#p-relay"/></svg></span><span><b>Relay</b>Email</span></a></li>
+                <li><a href="../ledge/index.html"><span class="pico" data-p="ledge"><svg class="ico"><use href="#p-ledge"/></svg></span><span><b>Ledge</b>Clients &amp; finance</span></a></li>
+              </ul>
+              <a class="mega__ai" href="../migoi/index.html"><span class="pico" data-p="migoi"><svg class="ico"><use href="#p-migoi"/></svg></span><span><b>Migoi AI</b>The assistant that connects every product</span><i>Preview</i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="nav__link" href="../trail/index.html" aria-current="page">Trail</a>
+      <a class="nav__link" href="../about/index.html" >About</a>
+      <a class="nav__link" href="../contact/index.html" >Contact</a>
+    </nav>
+
+    <div class="header__cta">
+      <a class="link" href="#sign-in" data-open="signin">Sign in</a>
+      <a class="btn btn--primary btn--sm" href="#get-started" data-open="signup">Get started</a>
+    </div>
+
+    <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer" data-burger><span></span><span></span></button>
+  </div>
+
+  <div class="drawer" id="drawer" data-drawer hidden>
+    <nav class="drawer__nav" aria-label="Mobile">
+      <a href="../index.html" >Home</a>
+      <div class="drawer__acc">
+        <button aria-expanded="false" data-acc>Products <svg class="ico"><use href="#i-down"/></svg></button>
+        <div class="drawer__sub" hidden>
+          <a href="../trail/index.html"><span class="pico" data-p="trail"><svg class="ico"><use href="#p-trail"/></svg></span>Trail <i class="live">Available</i></a>
+          <a href="../echo/index.html"><span class="pico" data-p="echo"><svg class="ico"><use href="#p-echo"/></svg></span>Echo</a>
+          <a href="../slate/index.html"><span class="pico" data-p="slate"><svg class="ico"><use href="#p-slate"/></svg></span>Slate</a>
+          <a href="../summit/index.html"><span class="pico" data-p="summit"><svg class="ico"><use href="#p-summit"/></svg></span>Summit</a>
+          <a href="../vista/index.html"><span class="pico" data-p="vista"><svg class="ico"><use href="#p-vista"/></svg></span>Vista</a>
+          <a href="../relay/index.html"><span class="pico" data-p="relay"><svg class="ico"><use href="#p-relay"/></svg></span>Relay</a>
+          <a href="../ledge/index.html"><span class="pico" data-p="ledge"><svg class="ico"><use href="#p-ledge"/></svg></span>Ledge</a>
+          <a href="../migoi/index.html"><span class="pico" data-p="migoi"><svg class="ico"><use href="#p-migoi"/></svg></span>Migoi AI</a>
+          <a class="drawer__all" href="../products/index.html">All products <svg class="ico"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <a href="../trail/index.html" aria-current="page">Trail</a>
+      <a href="../about/index.html" >About</a>
+      <a href="../contact/index.html" >Contact</a>
+    </nav>
+    <div class="drawer__cta">
+      <a class="btn btn--primary btn--lg" href="#get-started" data-open="signup">Get started</a>
+      <a class="btn btn--line btn--lg" href="#sign-in" data-open="signin">Sign in</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<!-- Hero -->
+<section class="thero">
+  <div class="container thero__grid">
+    <div class="thero__txt">
+      <span class="thero__mark"><span class="pico" data-p="trail"><svg class="ico"><use href="#p-trail"/></svg></span>Trail <span class="badge badge--live">Available now</span></span>
+      <h1 class="h1">Project management your team will actually use.</h1>
+      <p class="lede">Trail is a clear home for projects, tasks and the conversations around them. See the whole plan, know who owns what, and keep everyone moving in the same direction.</p>
+      <div class="phero__actions">
+        <a class="btn btn--primary btn--lg" href="#get-started" data-open="signup">Get started <svg class="ico"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--line btn--lg" href="#views">See the views</a>
+      </div>
+      <div class="vlinks" aria-label="Jump to a view"><a href="#views" data-goto="board">Board</a><a href="#views" data-goto="list">List</a><a href="#views" data-goto="timeline">Timeline</a><a href="#views" data-goto="workload">Workload</a></div>
+    </div>
+    <div class="thero__ui" role="group" aria-label="Interactive Trail preview"><div data-trail-ui data-views="board,list" data-default="board" data-chrome="app"></div></div>
+  </div>
+</section>
+
+<!-- Views -->
+<section class="section" id="views">
+  <div class="container">
+    <div class="head2 reveal">
+      <div><p class="kicker">Work your way</p><h2 class="h2">One project, four ways to see it.</h2></div>
+      <p class="lede">Everyone thinks about work differently. Switch views and the same tasks reshape themselves, so the plan stays one source of truth. Try it: drag a card, tick a task, watch the rest update.</p>
+    </div>
+    <div class="views__ui reveal" data-views-demo><div data-trail-ui data-views="board,list,timeline,workload" data-default="timeline" data-chrome="app"></div></div>
+    <div class="views__notes" data-stagger>
+      <button class="vnote" data-goto="board"><b>Board</b><span>Drag cards across stages. The fastest way to move work forward.</span></button>
+      <button class="vnote" data-goto="list"><b>List</b><span>Every task with owner, date and priority. Tick them off as you go.</span></button>
+      <button class="vnote is-on" data-goto="timeline"><b>Timeline</b><span>See how the weeks stack up, and where today lands.</span></button>
+      <button class="vnote" data-goto="workload"><b>Workload</b><span>Spot who is stretched before it becomes a late night.</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- Collaborate -->
+<section class="section section--soft" id="collaborate">
+  <div class="container collab__grid">
+    <div class="reveal">
+      <p class="kicker">Collaborate in context</p>
+      <h2 class="h2">Conversations live on the task.</h2>
+      <p class="lede">Decisions shouldn’t be scattered across chat threads and inboxes. In Trail, comments, subtasks and ownership sit right where the work is.</p>
+      <ul class="ticks">
+        <li><b>Comment on any task.</b> Ask, decide and move on, with the history right there.</li>
+        <li><b>Break work down.</b> Subtasks make “almost done” measurable.</li>
+        <li><b>Always know the owner.</b> Every task has a person and a date.</li>
+      </ul>
+    </div>
+    <div class="collab__ui reveal">
+      <div class="ui"><div data-trail-ui data-views="board" data-chrome="none" style="min-height:0"></div></div>
+      <div data-task-panel></div>
+    </div>
+  </div>
+</section>
+
+<!-- Visibility -->
+<section class="section health" id="visibility">
+  <div class="container health__grid">
+    <div class="reveal">
+      <p class="kicker">See the whole project</p>
+      <h2 class="h2">Know where things stand, without asking.</h2>
+      <p class="lede">Progress rolls up automatically from the tasks themselves. No status meeting, no spreadsheet, no “can you send an update?”.</p>
+      <ul class="ticks">
+        <li><b>Live progress.</b> Percent complete updates the moment a task does.</li>
+        <li><b>Balanced workload.</b> See who has room and who is carrying too much.</li>
+        <li><b>Shareable status.</b> One clear picture for the whole team.</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <div class="ui health__ui"><div data-stats data-variant="panel"></div></div>
+      <p class="health__hint">This panel is wired to the board above. Move a task and it changes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Getting started -->
+<section class="section" id="start">
+  <div class="container">
+    <div class="head2 reveal">
+      <div><p class="kicker">Getting started</p><h2 class="h2">Up and running in three steps.</h2></div>
+      <p class="lede">No lengthy setup or training. Start with a single project and grow from there.</p>
+    </div>
+    <ol class="start" data-stagger>
+      <li data-n="1"><h3>Create a project</h3><p>Name it, set a target date and add the first few tasks.</p></li>
+      <li data-n="2"><h3>Assign and schedule</h3><p>Give every task an owner and a due date so everyone knows what’s next.</p></li>
+      <li data-n="3"><h3>Watch progress roll up</h3><p>Switch between board, list, timeline and workload as the project moves.</p></li>
+    </ol>
+    <div class="start__cta reveal"><a class="btn btn--primary btn--lg" href="#get-started" data-open="signup">Create your first project <svg class="ico"><use href="#i-arrow"/></svg></a></div>
+  </div>
+</section>
+
+<!-- Use cases -->
+<section class="section section--soft">
+  <div class="container">
+    <div class="head2 reveal">
+      <div><p class="kicker">Built for how teams work</p><h2 class="h2">From launches to long-running work.</h2></div>
+      <p class="lede">Trail fits the shape of the work, not the other way round.</p>
+    </div>
+    <div class="uses" data-stagger>
+      <article class="use"><div class="use__img"><img src="../assets/img/p-maya.jpg" alt="A product lead with her laptop" width="900" height="1350" loading="lazy"></div><div><h3>Product launches</h3><p>Coordinate design, engineering and content toward one date.</p></div></article>
+      <article class="use"><div class="use__img"><img src="../assets/img/p-dan.jpg" alt="An engineer smiling" width="900" height="1350" loading="lazy"></div><div><h3>Engineering sprints</h3><p>Keep priorities, owners and blockers visible to the whole team.</p></div></article>
+      <article class="use"><div class="use__img"><img src="../assets/img/p-lena.jpg" alt="A designer laughing" width="900" height="1350" loading="lazy"></div><div><h3>Client projects</h3><p>Run delivery clearly now, and share progress with clients as Vista arrives.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- Ecosystem -->
+<section class="section">
+  <div class="container next reveal">
+    <div>
+      <p class="kicker">Part of Merudha</p>
+      <h2 class="h2">Trail is just the beginning.</h2>
+      <p class="lede">Every Merudha product shares the same people, projects and account. As Echo, Slate, Summit and the rest arrive, the work you start in Trail stays connected to all of it.</p>
+      <div class="next__chips"><span><span class="pico pico--sm" data-p="echo"><svg class="ico"><use href="#p-echo"/></svg></span>Echo</span><span><span class="pico pico--sm" data-p="slate"><svg class="ico"><use href="#p-slate"/></svg></span>Slate</span><span><span class="pico pico--sm" data-p="summit"><svg class="ico"><use href="#p-summit"/></svg></span>Summit</span><span><span class="pico pico--sm" data-p="vista"><svg class="ico"><use href="#p-vista"/></svg></span>Vista</span><span><span class="pico pico--sm" data-p="relay"><svg class="ico"><use href="#p-relay"/></svg></span>Relay</span><span><span class="pico pico--sm" data-p="ledge"><svg class="ico"><use href="#p-ledge"/></svg></span>Ledge</span><span><span class="pico pico--sm" data-p="migoi"><svg class="ico"><use href="#p-migoi"/></svg></span>Migoi</span></div>
+    </div>
+    <a class="btn btn--line btn--lg" href="../products/index.html">See the ecosystem <svg class="ico"><use href="#i-arrow"/></svg></a>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container reveal">
+    <h2>Give your team a clearer way to work.</h2>
+    <p>Start with Trail today. It takes a few minutes to set up your first project.</p>
+    <div class="cta__actions">
+      <a class="btn btn--white btn--lg" href="#get-started" data-open="signup">Get Started <svg class="ico"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn--ghost-w btn--lg" href="../contact/index.html">Talk to us</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="footer">
+  <div class="container footer__main">
+    <div class="footer__brand">
+      <a class="brand" href="../index.html" aria-label="Merudha home"><img src="../assets/logo.svg" alt="Merudha" width="150" height="42"></a>
+      <p class="footer__tag">The connected workspace for modern teams.</p>
+      <form class="news" data-demo-form novalidate>
+        <label for="news-email">Product updates, occasionally</label>
+        <div class="news__row">
+          <input id="news-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required>
+          <button class="btn btn--primary" type="submit">Subscribe</button>
+        </div>
+        <p class="news__msg" data-msg aria-live="polite"></p>
+      </form>
+      <ul class="social" aria-label="Social">
+        <li><a href="https://www.linkedin.com/company/merudha" aria-label="Merudha on LinkedIn" rel="noopener" target="_blank"><svg class="ico"><use href="#i-in"/></svg></a></li>
+        <li><a href="https://x.com/merudha" aria-label="Merudha on X" rel="noopener" target="_blank"><svg class="ico"><use href="#i-xsoc"/></svg></a></li>
+        <li><a href="https://www.youtube.com/@merudha" aria-label="Merudha on YouTube" rel="noopener" target="_blank"><svg class="ico"><use href="#i-yt"/></svg></a></li>
+      </ul>
+    </div>
+
+    <nav class="footer__col" aria-label="Products">
+      <h4>Products</h4>
+      <a href="../trail/index.html">Trail <i class="live">Available</i></a>
+      <a href="../echo/index.html">Echo</a>
+      <a href="../slate/index.html">Slate</a>
+      <a href="../summit/index.html">Summit</a>
+      <a href="../vista/index.html">Vista</a>
+      <a href="../relay/index.html">Relay</a>
+      <a href="../ledge/index.html">Ledge</a>
+      <a href="../migoi/index.html">Migoi AI</a>
+    </nav>
+    <nav class="footer__col" aria-label="Company">
+      <h4>Company</h4>
+      <a href="../about/index.html">About</a>
+      <a href="../products/index.html">All products</a>
+      <a href="../contact/index.html">Contact</a>
+      <a href="#sign-in" data-open="signin">Sign in</a>
+      <a href="#get-started" data-open="signup">Get started</a>
+    </nav>
+    <nav class="footer__col" aria-label="Resources">
+      <h4>Resources</h4>
+      <a href="../trail/index.html#views">Explore Trail views</a>
+      <a href="../trail/index.html#start">Getting started</a>
+      <a href="../products/index.html#ecosystem">All products</a>
+      <a href="../contact/index.html#faq">Support</a>
+    </nav>
+  </div>
+
+  <div class="container footer__bar">
+    <p>© <span data-year>2026</span> Merudha. All rights reserved.</p>
+    <ul class="footer__legal">
+      <li><a href="../contact/index.html#legal">Privacy</a></li>
+      <li><a href="../contact/index.html#legal">Terms</a></li>
+      <li><a href="../contact/index.html">Contact</a></li>
+    </ul>
+  </div>
+  <div class="footer__word" aria-hidden="true"></div>
+</footer>
+
+<dialog class="dlg" id="access" aria-labelledby="dlg-title">
+  <form method="dialog" class="dlg__x"><button aria-label="Close"><svg class="ico"><use href="#i-x"/></svg></button></form>
+  <form class="dlg__form" data-access-form novalidate>
+    <h2 id="dlg-title" data-dlg-title>Get started with Trail</h2>
+    <p class="dlg__sub" data-dlg-sub>Create your workspace. No credit card needed.</p>
+    <label class="field" data-only="signup notify"><span>Full name</span><input name="name" autocomplete="name" placeholder="Maya Alvarez"></label>
+    <label class="field"><span>Work email</span><input name="email" type="email" autocomplete="email" placeholder="you@company.com" required></label>
+    <label class="field" data-only="signin"><span>Password</span><input name="password" type="password" autocomplete="current-password" placeholder="••••••••"></label>
+    <p class="dlg__err" role="alert" data-dlg-err hidden></p>
+    <button class="btn btn--primary btn--lg dlg__submit" type="submit" data-dlg-btn>Create workspace</button>
+    <p class="dlg__switch" data-dlg-switch></p>
+  </form>
+  <div class="dlg__done" data-dlg-done hidden>
+    <span class="dlg__tick"><svg class="ico"><use href="#i-check"/></svg></span>
+    <h2 data-done-title>You’re on the list</h2>
+    <p data-done-text></p>
+    <button class="btn btn--line" type="button" data-dlg-close>Close</button>
+  </div>
+</dialog>
+
+  <script src="../js/core.js"></script>
+  <script src="../js/ui.js"></script>
+  <script src="../js/fx.js"></script>
+  <script src="../js/trail.js"></script>
+</body>
+</html>

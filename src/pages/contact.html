@@ -1,0 +1,58 @@
+title: Contact — Merudha
+desc: Questions about Trail or the Merudha ecosystem? Send us a message and find answers to common questions.
+nav: contact
+css: pages
+out: contact
+---
+<section class="phero">
+  <div class="container contact__grid">
+    <div>
+      <p class="kicker">Contact</p>
+      <h1 class="h1">Let’s talk about how your team works.</h1>
+      <p class="lede">Questions about Trail, ideas for the roadmap, or curious about what’s coming? Send us a note and a real person will read it.</p>
+      <ul class="ways">
+        <li><svg class="ico"><use href="#i-mail"/></svg><div><b>Email us</b><a href="mailto:hello@merudha.com">hello@merudha.com</a></div></li>
+        <li><svg class="ico"><use href="#i-trail"/></svg><div><b>Using Trail</b><span>Choose “Trail” in the form and tell us what you’re trying to do.</span></div></li>
+        <li><svg class="ico"><use href="#i-users"/></svg><div><b>Partnerships &amp; press</b><span>Pick the topic that fits and we’ll route it to the right person.</span></div></li>
+      </ul>
+    </div>
+
+    <form class="cform reveal" data-demo-form data-ok="Thanks for your message. We’ll get back to you soon." data-reset="true" novalidate>
+      <h2>Send us a message</h2>
+      <div class="cform__row">
+        <label class="field"><span>Name</span><input name="name" autocomplete="name" placeholder="Maya Alvarez" required></label>
+        <label class="field"><span>Work email</span><input name="email" type="email" autocomplete="email" placeholder="you@company.com" required></label>
+      </div>
+      <label class="field"><span>Topic</span>
+        <select name="topic"><option>Trail: product question</option><option>General question</option><option>Roadmap or feature idea</option><option>Partnerships</option><option>Press</option><option>Something else</option></select>
+      </label>
+      <label class="field"><span>Message</span><textarea name="message" placeholder="Tell us a little about your team and what you need." required></textarea></label>
+      <button class="btn btn--primary btn--lg" type="submit">Send message <svg class="ico"><use href="#i-send"/></svg></button>
+      <p class="cform__msg" data-msg aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<section class="section section--soft" id="faq">
+  <div class="container">
+    <div class="head2 reveal">
+      <div><p class="kicker">Support</p><h2 class="h2">Common questions.</h2></div>
+      <p class="lede">Can’t find what you need? Use the form above or email <a class="arrow-link" style="margin:0;display:inline" href="mailto:hello@merudha.com">hello@merudha.com</a>.</p>
+    </div>
+    <div class="faq reveal">
+      <details open><summary>Is Trail available now?</summary><p>Yes. Trail is the first Merudha product and you can get started today from the <a href="{{root}}trail/">Trail page</a>.</p></details>
+      <details><summary>When will the other products launch?</summary><p>Echo, Slate, Summit, Vista, Relay, Ledge and Migoi are being built in stages, so availability varies by product. Open any of them on the <a href="{{root}}products/#ecosystem">products page</a> and ask to be notified.</p></details>
+      <details><summary>Will I need a separate account for each product?</summary><p>No. The ecosystem is designed around one account, so people and projects carry across every Merudha product as it arrives.</p></details>
+      <details><summary>What is Migoi?</summary><p>Migoi is the AI assistant we’re building to work across Merudha. It’s in development, and you can try an illustrative demo on the <a href="{{root}}migoi/">home page</a>.</p></details>
+      <details><summary>I have a feature request. Where do I send it?</summary><p>We’d love to hear it. Send it through the form above and choose “Roadmap or feature idea”.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="legal">
+  <div class="container legal reveal">
+    <p class="kicker">Privacy &amp; terms</p>
+    <h2 class="h2">Our policies.</h2>
+    <p>Merudha’s privacy policy and terms of service will be published here ahead of general availability. If you have questions about how your information is handled in the meantime, email <a href="mailto:hello@merudha.com">hello@merudha.com</a>.</p>
+  </div>
+</section>

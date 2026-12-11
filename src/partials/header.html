@@ -1,0 +1,72 @@
+<header class="header" data-header>
+  <div class="container header__row">
+    <a class="brand" href="{{root}}" aria-label="Merudha home"><img src="{{root}}assets/logo.svg" alt="Merudha" width="140" height="39"></a>
+
+    <nav class="nav" aria-label="Primary" data-nav>
+      <a class="nav__link" href="{{root}}" {{cur_home}}>Home</a>
+      <div class="nav__item" data-mega>
+        <a class="nav__link" href="{{root}}products/" {{cur_products}} aria-expanded="false" aria-controls="mega" data-mega-toggle>Products <svg class="ico"><use href="#i-down"/></svg></a>
+        <div class="mega" id="mega">
+          <div class="container mega__in">
+            <a class="mega__feature" href="{{root}}trail/">
+              <span class="badge badge--live">Available now</span>
+              <span class="pico pico--lg" data-p="trail"><svg class="ico"><use href="#p-trail"/></svg></span>
+              <b>Trail</b>
+              <span>Project &amp; task management. Boards, lists, timelines and workload in one place.</span>
+              <em>Explore Trail <svg class="ico"><use href="#i-arrow"/></svg></em>
+            </a>
+            <div class="mega__col">
+              <p class="mega__h">More from Merudha</p>
+              <ul class="mega__grid">
+                <li><a href="{{root}}echo/"><span class="pico" data-p="echo"><svg class="ico"><use href="#p-echo"/></svg></span><span><b>Echo</b>Team chat</span></a></li>
+                <li><a href="{{root}}slate/"><span class="pico" data-p="slate"><svg class="ico"><use href="#p-slate"/></svg></span><span><b>Slate</b>Work &amp; documents</span></a></li>
+                <li><a href="{{root}}summit/"><span class="pico" data-p="summit"><svg class="ico"><use href="#p-summit"/></svg></span><span><b>Summit</b>Video meetings</span></a></li>
+                <li><a href="{{root}}vista/"><span class="pico" data-p="vista"><svg class="ico"><use href="#p-vista"/></svg></span><span><b>Vista</b>Client workspace</span></a></li>
+                <li><a href="{{root}}relay/"><span class="pico" data-p="relay"><svg class="ico"><use href="#p-relay"/></svg></span><span><b>Relay</b>Email</span></a></li>
+                <li><a href="{{root}}ledge/"><span class="pico" data-p="ledge"><svg class="ico"><use href="#p-ledge"/></svg></span><span><b>Ledge</b>Clients &amp; finance</span></a></li>
+              </ul>
+              <a class="mega__ai" href="{{root}}migoi/"><span class="pico" data-p="migoi"><svg class="ico"><use href="#p-migoi"/></svg></span><span><b>Migoi AI</b>The assistant that connects every product</span><i>Preview</i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="nav__link" href="{{root}}trail/" {{cur_trail}}>Trail</a>
+      <a class="nav__link" href="{{root}}about/" {{cur_about}}>About</a>
+      <a class="nav__link" href="{{root}}contact/" {{cur_contact}}>Contact</a>
+    </nav>
+
+    <div class="header__cta">
+      <a class="link" href="#sign-in" data-open="signin">Sign in</a>
+      <a class="btn btn--primary btn--sm" href="#get-started" data-open="signup">Get started</a>
+    </div>
+
+    <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer" data-burger><span></span><span></span></button>
+  </div>
+
+  <div class="drawer" id="drawer" data-drawer hidden>
+    <nav class="drawer__nav" aria-label="Mobile">
+      <a href="{{root}}" {{cur_home}}>Home</a>
+      <div class="drawer__acc">
+        <button aria-expanded="false" data-acc>Products <svg class="ico"><use href="#i-down"/></svg></button>
+        <div class="drawer__sub" hidden>
+          <a href="{{root}}trail/"><span class="pico" data-p="trail"><svg class="ico"><use href="#p-trail"/></svg></span>Trail <i class="live">Available</i></a>
+          <a href="{{root}}echo/"><span class="pico" data-p="echo"><svg class="ico"><use href="#p-echo"/></svg></span>Echo</a>
+          <a href="{{root}}slate/"><span class="pico" data-p="slate"><svg class="ico"><use href="#p-slate"/></svg></span>Slate</a>
+          <a href="{{root}}summit/"><span class="pico" data-p="summit"><svg class="ico"><use href="#p-summit"/></svg></span>Summit</a>
+          <a href="{{root}}vista/"><span class="pico" data-p="vista"><svg class="ico"><use href="#p-vista"/></svg></span>Vista</a>
+          <a href="{{root}}relay/"><span class="pico" data-p="relay"><svg class="ico"><use href="#p-relay"/></svg></span>Relay</a>
+          <a href="{{root}}ledge/"><span class="pico" data-p="ledge"><svg class="ico"><use href="#p-ledge"/></svg></span>Ledge</a>
+          <a href="{{root}}migoi/"><span class="pico" data-p="migoi"><svg class="ico"><use href="#p-migoi"/></svg></span>Migoi AI</a>
+          <a class="drawer__all" href="{{root}}products/">All products <svg class="ico"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <a href="{{root}}trail/" {{cur_trail}}>Trail</a>
+      <a href="{{root}}about/" {{cur_about}}>About</a>
+      <a href="{{root}}contact/" {{cur_contact}}>Contact</a>
+    </nav>
+    <div class="drawer__cta">
+      <a class="btn btn--primary btn--lg" href="#get-started" data-open="signup">Get started</a>
+      <a class="btn btn--line btn--lg" href="#sign-in" data-open="signin">Sign in</a>
+    </div>
+  </div>
+</header>

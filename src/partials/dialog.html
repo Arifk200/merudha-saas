@@ -1,0 +1,19 @@
+<dialog class="dlg" id="access" aria-labelledby="dlg-title">
+  <form method="dialog" class="dlg__x"><button aria-label="Close"><svg class="ico"><use href="#i-x"/></svg></button></form>
+  <form class="dlg__form" data-access-form novalidate>
+    <h2 id="dlg-title" data-dlg-title>Get started with Trail</h2>
+    <p class="dlg__sub" data-dlg-sub>Create your workspace. No credit card needed.</p>
+    <label class="field" data-only="signup notify"><span>Full name</span><input name="name" autocomplete="name" placeholder="Maya Alvarez"></label>
+    <label class="field"><span>Work email</span><input name="email" type="email" autocomplete="email" placeholder="you@company.com" required></label>
+    <label class="field" data-only="signin"><span>Password</span><input name="password" type="password" autocomplete="current-password" placeholder="••••••••"></label>
+    <p class="dlg__err" role="alert" data-dlg-err hidden></p>
+    <button class="btn btn--primary btn--lg dlg__submit" type="submit" data-dlg-btn>Create workspace</button>
+    <p class="dlg__switch" data-dlg-switch></p>
+  </form>
+  <div class="dlg__done" data-dlg-done hidden>
+    <span class="dlg__tick"><svg class="ico"><use href="#i-check"/></svg></span>
+    <h2 data-done-title>You’re on the list</h2>
+    <p data-done-text></p>
+    <button class="btn btn--line" type="button" data-dlg-close>Close</button>
+  </div>
+</dialog>

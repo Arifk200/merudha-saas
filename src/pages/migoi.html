@@ -1,0 +1,48 @@
+title: Migoi — AI assistant | Merudha
+desc: Migoi: the AI assistant for the Merudha ecosystem. Ask in plain language and get answers from your real work.
+nav: products
+css: pages product landing migoi
+js: products migoi
+out: migoi
+---
+<section class="lp lp--dark lp-migoi"><div class="lp__glow"></div><div class="container lp-center"><p class="lp-pill"><span class="pico" data-p="migoi"><svg class="ico"><use href="#p-migoi"/></svg></span>Migoi · AI assistant</p><h1 class="lp-h1 lp-h1--xl">Ask once. Migoi works across Merudha.</h1><p class="lp-lede">An assistant that looks through your projects, answers from your real work, drafts the update you were about to write and suggests the next step, with your approval every time.</p><div class="phero__actions"><a class="btn btn--white btn--lg" href="#get-started" data-open="notify" data-product="Migoi">Request early access <svg class="ico"><use href="#i-arrow"/></svg></a><a class="btn btn--ghost-w btn--lg" href="{{root}}trail/">Explore Trail</a></div></div></section>
+<section class="section migoi on-dark" id="migoi">
+  <div class="container">
+    <div class="migoi__head reveal">
+      <div>
+        <p class="kicker">Migoi AI · Preview</p>
+        <h2 class="h2">Ask Migoi. It works across Merudha.</h2>
+      </div>
+      <p class="lede">Migoi is the AI assistant we’re building to work across the whole ecosystem. Ask in plain language and it looks through your projects, answers from your real work, and helps you act on it. This demo runs on a sample Trail project.</p>
+    </div>
+
+    <div class="demo reveal" data-migoi>
+      <aside class="demo__side">
+        <p class="demo__lbl">Try asking</p>
+        <button class="q" data-q="risk"><svg class="ico"><use href="#i-eye"/></svg>What’s at risk this week?</button>
+        <button class="q" data-q="summary"><svg class="ico"><use href="#i-doc"/></svg>Summarise the Spring launch</button>
+        <button class="q" data-q="capacity"><svg class="ico"><use href="#i-users"/></svg>Who has capacity?</button>
+        <button class="q" data-q="draft"><svg class="ico"><use href="#i-mail"/></svg>Draft a status update</button>
+        <p class="demo__ctx"><i></i>Context: Spring launch · Trail</p>
+      </aside>
+      <div class="demo__main">
+        <div class="demo__top"><svg class="ico"><use href="#i-spark"/></svg><b>Migoi</b><span class="badge badge--tint">Preview</span></div>
+        <div class="demo__log" data-log aria-live="polite" tabindex="0">
+          <div class="m m--ai"><p>Hi, I’m Migoi. I can look across your Trail projects and answer from the work itself. Pick a question on the left, or type your own.</p></div>
+        </div>
+        <form class="demo__in" data-ask autocomplete="off"><input name="q" placeholder="Ask Migoi about Spring launch…" aria-label="Ask Migoi" maxlength="120"><button aria-label="Send"><svg class="ico"><use href="#i-send"/></svg></button></form>
+      </div>
+    </div>
+
+    <ul class="caps" data-stagger>
+      <li><span class="caps__n">01</span><b>Answers from your work</b><span>Ask about status, owners or deadlines and get a straight answer with the source beside it.</span></li>
+      <li><span class="caps__n">02</span><b>Drafts and summarises</b><span>Turn a project into a short update you can send, in your team’s voice.</span></li>
+      <li><span class="caps__n">03</span><b>Acts with your approval</b><span>Migoi suggests the next step. Nothing happens until you say so.</span></li>
+    </ul>
+    <p class="migoi__note">Illustrative preview. Migoi is in development, so its capabilities and interface will change before release.</p>
+  </div>
+</section>
+
+<section class="section"><div class="container"><div class="head2 reveal"><div><p class="kicker">What Migoi does</p><h2 class="h2">Four ways Migoi helps.</h2></div><p class="lede">Always grounded in your work, and never acting without you.</p></div>
+<div class="lp-caps reveal" data-tabs><div class="lp-caps__t" role="tablist"><button role="tab" aria-selected="true" data-c="0">Ask</button><button role="tab" aria-selected="false" data-c="1">Summarise</button><button role="tab" aria-selected="false" data-c="2">Draft</button><button role="tab" aria-selected="false" data-c="3">Act</button></div><div class="lp-caps__p"><div class="lp-pane" data-pane="0"><div class="lp-q">What’s at risk this week?</div><div class="lp-a"><span class="aiav"><svg class="ico"><use href="#i-spark"/></svg></span><div><p>Two tasks may slip before launch. QA the mobile build is due Apr 18 and has one open comment.</p><small>Sources · Trail · 8 tasks</small><div class="lp-ok"><button>Approve</button><button>Not now</button></div></div></div></div><div class="lp-pane" data-pane="1" hidden><div class="lp-q">Summarise the Spring launch</div><div class="lp-a"><span class="aiav"><svg class="ico"><use href="#i-spark"/></svg></span><div><p>Spring launch is 25% complete. Design is in progress with Lena, and QA is the closest risk.</p><small>Sources · Trail · 8 tasks</small><div class="lp-ok"><button>Approve</button><button>Not now</button></div></div></div></div><div class="lp-pane" data-pane="2" hidden><div class="lp-q">Draft a status update for the team</div><div class="lp-a"><span class="aiav"><svg class="ico"><use href="#i-spark"/></svg></span><div><p>Hi all, quick update: onboarding design is in progress and we’re on track for Apr 30. QA is the one to watch.</p><small>Sources · Trail · comments</small><div class="lp-ok"><button>Approve</button><button>Not now</button></div></div></div></div><div class="lp-pane" data-pane="3" hidden><div class="lp-q">Who has capacity?</div><div class="lp-a"><span class="aiav"><svg class="ico"><use href="#i-spark"/></svg></span><div><p>Inés has the most room this week. Want me to suggest moving Customer interviews to her?</p><small>Sources · Trail · workload</small><div class="lp-ok"><button>Approve</button><button>Not now</button></div></div></div></div></div></div></div></section><section class="section lp-navy"><div class="container lp-split2"><div class="reveal"><p class="kicker">Grounded, not guessing</p><h2 class="h2">Every answer shows its source.</h2><p class="lede">Migoi answers from your projects and tasks, and tells you where each answer came from, so you can check it in a click.</p></div>
+<div class="lp-src reveal"><div class="lp-src__a">Two tasks may slip before launch.</div><div class="lp-src__s"><span class="tag tag--live">Trail · 8 tasks</span><span class="tag">Design onboarding flow</span><span class="tag">QA the mobile build</span></div></div></div></section><section class="section section--soft"><div class="container pfaq"><div class="reveal"><p class="kicker">Questions</p><h2 class="h2">Good to know.</h2></div><div class="faq reveal" style="margin-top:0"><details open><summary>Will Migoi act without asking?</summary><p>No. Migoi suggests and drafts, and nothing happens until you approve it.</p></details><details><summary>Is Migoi available now?</summary><p>Migoi is in development. Request early access and we’ll email you as soon as it’s ready for your workspace.</p></details><details><summary>Does it work with Trail?</summary><p>Yes. Every Merudha product shares the same people, projects and account, so work flows between them.</p></details></div></div></section><section class="lp-cta lp-cta--dark"><div class="container reveal"><span class="lp-cta__ico"><span class="pico" data-p="migoi"><svg class="ico"><use href="#p-migoi"/></svg></span></span><h2>Bring Migoi to your team.</h2><p>Start with Trail today and tell us you want Migoi. We’ll email you the moment it’s ready for your workspace.</p><div class="cta__actions" style="justify-content:center"><a class="btn btn--white btn--lg" href="#get-started" data-open="notify" data-product="Migoi">Request early access <svg class="ico"><use href="#i-arrow"/></svg></a><a class="btn btn--ghost-w btn--lg" href="{{root}}products/">All products</a></div></div></section>

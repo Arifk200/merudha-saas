@@ -1,0 +1,135 @@
+title: Trail — Project management your team will actually use | Merudha
+desc: Trail is Merudha’s project and task management product. Boards, lists, timelines and workload views, with comments and live progress in one place.
+nav: trail
+css: pages
+js: trail
+out: trail
+---
+<!-- Hero -->
+<section class="thero">
+  <div class="container thero__grid">
+    <div class="thero__txt">
+      <span class="thero__mark"><span class="pico" data-p="trail"><svg class="ico"><use href="#p-trail"/></svg></span>Trail <span class="badge badge--live">Available now</span></span>
+      <h1 class="h1">Project management your team will actually use.</h1>
+      <p class="lede">Trail is a clear home for projects, tasks and the conversations around them. See the whole plan, know who owns what, and keep everyone moving in the same direction.</p>
+      <div class="phero__actions">
+        <a class="btn btn--primary btn--lg" href="#get-started" data-open="signup">Get started <svg class="ico"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--line btn--lg" href="#views">See the views</a>
+      </div>
+      <div class="vlinks" aria-label="Jump to a view"><a href="#views" data-goto="board">Board</a><a href="#views" data-goto="list">List</a><a href="#views" data-goto="timeline">Timeline</a><a href="#views" data-goto="workload">Workload</a></div>
+    </div>
+    <div class="thero__ui" role="group" aria-label="Interactive Trail preview"><div data-trail-ui data-views="board,list" data-default="board" data-chrome="app"></div></div>
+  </div>
+</section>
+
+<!-- Views -->
+<section class="section" id="views">
+  <div class="container">
+    <div class="head2 reveal">
+      <div><p class="kicker">Work your way</p><h2 class="h2">One project, four ways to see it.</h2></div>
+      <p class="lede">Everyone thinks about work differently. Switch views and the same tasks reshape themselves, so the plan stays one source of truth. Try it: drag a card, tick a task, watch the rest update.</p>
+    </div>
+    <div class="views__ui reveal" data-views-demo><div data-trail-ui data-views="board,list,timeline,workload" data-default="timeline" data-chrome="app"></div></div>
+    <div class="views__notes" data-stagger>
+      <button class="vnote" data-goto="board"><b>Board</b><span>Drag cards across stages. The fastest way to move work forward.</span></button>
+      <button class="vnote" data-goto="list"><b>List</b><span>Every task with owner, date and priority. Tick them off as you go.</span></button>
+      <button class="vnote is-on" data-goto="timeline"><b>Timeline</b><span>See how the weeks stack up, and where today lands.</span></button>
+      <button class="vnote" data-goto="workload"><b>Workload</b><span>Spot who is stretched before it becomes a late night.</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- Collaborate -->
+<section class="section section--soft" id="collaborate">
+  <div class="container collab__grid">
+    <div class="reveal">
+      <p class="kicker">Collaborate in context</p>
+      <h2 class="h2">Conversations live on the task.</h2>
+      <p class="lede">Decisions shouldn’t be scattered across chat threads and inboxes. In Trail, comments, subtasks and ownership sit right where the work is.</p>
+      <ul class="ticks">
+        <li><b>Comment on any task.</b> Ask, decide and move on, with the history right there.</li>
+        <li><b>Break work down.</b> Subtasks make “almost done” measurable.</li>
+        <li><b>Always know the owner.</b> Every task has a person and a date.</li>
+      </ul>
+    </div>
+    <div class="collab__ui reveal">
+      <div class="ui"><div data-trail-ui data-views="board" data-chrome="none" style="min-height:0"></div></div>
+      <div data-task-panel></div>
+    </div>
+  </div>
+</section>
+
+<!-- Visibility -->
+<section class="section health" id="visibility">
+  <div class="container health__grid">
+    <div class="reveal">
+      <p class="kicker">See the whole project</p>
+      <h2 class="h2">Know where things stand, without asking.</h2>
+      <p class="lede">Progress rolls up automatically from the tasks themselves. No status meeting, no spreadsheet, no “can you send an update?”.</p>
+      <ul class="ticks">
+        <li><b>Live progress.</b> Percent complete updates the moment a task does.</li>
+        <li><b>Balanced workload.</b> See who has room and who is carrying too much.</li>
+        <li><b>Shareable status.</b> One clear picture for the whole team.</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <div class="ui health__ui"><div data-stats data-variant="panel"></div></div>
+      <p class="health__hint">This panel is wired to the board above. Move a task and it changes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Getting started -->
+<section class="section" id="start">
+  <div class="container">
+    <div class="head2 reveal">
+      <div><p class="kicker">Getting started</p><h2 class="h2">Up and running in three steps.</h2></div>
+      <p class="lede">No lengthy setup or training. Start with a single project and grow from there.</p>
+    </div>
+    <ol class="start" data-stagger>
+      <li data-n="1"><h3>Create a project</h3><p>Name it, set a target date and add the first few tasks.</p></li>
+      <li data-n="2"><h3>Assign and schedule</h3><p>Give every task an owner and a due date so everyone knows what’s next.</p></li>
+      <li data-n="3"><h3>Watch progress roll up</h3><p>Switch between board, list, timeline and workload as the project moves.</p></li>
+    </ol>
+    <div class="start__cta reveal"><a class="btn btn--primary btn--lg" href="#get-started" data-open="signup">Create your first project <svg class="ico"><use href="#i-arrow"/></svg></a></div>
+  </div>
+</section>
+
+<!-- Use cases -->
+<section class="section section--soft">
+  <div class="container">
+    <div class="head2 reveal">
+      <div><p class="kicker">Built for how teams work</p><h2 class="h2">From launches to long-running work.</h2></div>
+      <p class="lede">Trail fits the shape of the work, not the other way round.</p>
+    </div>
+    <div class="uses" data-stagger>
+      <article class="use"><div class="use__img"><img src="{{root}}assets/img/p-maya.jpg" alt="A product lead with her laptop" width="900" height="1350" loading="lazy"></div><div><h3>Product launches</h3><p>Coordinate design, engineering and content toward one date.</p></div></article>
+      <article class="use"><div class="use__img"><img src="{{root}}assets/img/p-dan.jpg" alt="An engineer smiling" width="900" height="1350" loading="lazy"></div><div><h3>Engineering sprints</h3><p>Keep priorities, owners and blockers visible to the whole team.</p></div></article>
+      <article class="use"><div class="use__img"><img src="{{root}}assets/img/p-lena.jpg" alt="A designer laughing" width="900" height="1350" loading="lazy"></div><div><h3>Client projects</h3><p>Run delivery clearly now, and share progress with clients as Vista arrives.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- Ecosystem -->
+<section class="section">
+  <div class="container next reveal">
+    <div>
+      <p class="kicker">Part of Merudha</p>
+      <h2 class="h2">Trail is just the beginning.</h2>
+      <p class="lede">Every Merudha product shares the same people, projects and account. As Echo, Slate, Summit and the rest arrive, the work you start in Trail stays connected to all of it.</p>
+      <div class="next__chips"><span><span class="pico pico--sm" data-p="echo"><svg class="ico"><use href="#p-echo"/></svg></span>Echo</span><span><span class="pico pico--sm" data-p="slate"><svg class="ico"><use href="#p-slate"/></svg></span>Slate</span><span><span class="pico pico--sm" data-p="summit"><svg class="ico"><use href="#p-summit"/></svg></span>Summit</span><span><span class="pico pico--sm" data-p="vista"><svg class="ico"><use href="#p-vista"/></svg></span>Vista</span><span><span class="pico pico--sm" data-p="relay"><svg class="ico"><use href="#p-relay"/></svg></span>Relay</span><span><span class="pico pico--sm" data-p="ledge"><svg class="ico"><use href="#p-ledge"/></svg></span>Ledge</span><span><span class="pico pico--sm" data-p="migoi"><svg class="ico"><use href="#p-migoi"/></svg></span>Migoi</span></div>
+    </div>
+    <a class="btn btn--line btn--lg" href="{{root}}products/">See the ecosystem <svg class="ico"><use href="#i-arrow"/></svg></a>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container reveal">
+    <h2>Give your team a clearer way to work.</h2>
+    <p>Start with Trail today. It takes a few minutes to set up your first project.</p>
+    <div class="cta__actions">
+      <a class="btn btn--white btn--lg" href="#get-started" data-open="signup">Get Started <svg class="ico"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn--ghost-w btn--lg" href="{{root}}contact/">Talk to us</a>
+    </div>
+  </div>
+</section>
