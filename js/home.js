@@ -120,3 +120,42 @@
   }
   $$('[data-perm] .perm__r button').forEach((b) => b.addEventListener('click', () => b.classList.toggle('on')));
 })();
+
+/* Role tabs */
+(() => {
+  const { $, $$ } = window.Merudha;
+  const root = $('[data-roles]'); if (!root) return;
+  const tabs = $$('.rl__t', root), panes = $$('[data-rlp]', root);
+  tabs.forEach((t) => t.addEventListener('click', () => {
+    tabs.forEach((x) => { const on = x === t; x.classList.toggle('is-on', on); x.setAttribute('aria-selected', on); });
+    panes.forEach((p) => { p.hidden = p.dataset.rlp !== t.dataset.rl; });
+  }));
+})();
+
+/* Why: expanding principle cards */
+(() => {
+  const { $, $$ } = window.Merudha;
+  const root = $('[data-why]'); if (!root) return;
+  const cards = $$('.wx', root);
+  const on = (c) => cards.forEach((x) => x.classList.toggle('is-on', x === c));
+  cards.forEach((c) => { c.addEventListener('mouseenter', () => on(c)); c.addEventListener('focus', () => on(c)); c.addEventListener('click', () => on(c)); });
+})();
+/* Migoi: typing effect when switching agent */
+(() => {
+  const { $, $$ } = window.Merudha;
+  const root = $('[data-agents]'); if (!root) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let timer;
+  $$('.ag__t', root).forEach((t) => t.addEventListener('click', () => {
+    const pane = $('[data-agp="' + t.dataset.ag + '"]', root); if (!pane) return;
+    const p = $('.ag__a p', pane), rest = $$('.ag__a small, .ag__ok', pane);
+    if (!p) return;
+    const full = p.dataset.full || (p.dataset.full = p.textContent);
+    clearInterval(timer); p.textContent = ''; rest.forEach((r) => { r.style.visibility = 'hidden'; });
+    let i = 0;
+    timer = setInterval(() => {
+      i += 2; p.textContent = full.slice(0, i);
+      if (i >= full.length) { clearInterval(timer); p.textContent = full; rest.forEach((r) => { r.style.visibility = ''; }); }
+    }, 16);
+  }));
+})();
