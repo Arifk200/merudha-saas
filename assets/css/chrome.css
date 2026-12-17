@@ -123,3 +123,9 @@
 /* v28: smaller side margins site-wide (wider container) */
 .wrap,.m-wrap,.hf-in,.hf-nav{width:min(1320px,100% - 40px)!important}
 @media (max-width:700px){.wrap,.m-wrap,.hf-in,.hf-nav{width:calc(100% - 28px)!important}}
+
+/* v28: one consistent vertical rhythm for every section */
+.sec,.ip-sec,.mig,.faq,.story,.suite{padding-block:72px!important}
+.sec-head,.head,.ip-head{margin-bottom:36px!important}
+.suite .sec-head,.story .sec-head{margin-bottom:36px!important}
+@media (max-width:700px){.sec,.ip-sec,.mig,.faq,.story,.suite{padding-block:52px!important}.sec-head,.head,.ip-head{margin-bottom:28px!important}}
