@@ -1,0 +1,9 @@
+/* v22 theme: same type and one blue family across inner pages (loaded after page CSS) */
+:root{--f:"Inter","Helvetica Neue",Arial,sans-serif;--ink:#1D1D1F;--blue-d:#1D4FC4}
+h1,h2,h3,.tt{font-family:"Inter Tight","Inter","Helvetica Neue",sans-serif}
+.t-trail,.t-slate,.t-summit,.t-echo,.t-vista,.t-migoi{--c1:#6F9BFF;--c2:#2563EB;--tint:#EEF3FF;--ink2:#1D4FC4}
+.btn{background:#2563EB}.btn:hover{background:#1D4FC4}
+.btn-w{background:#fff;color:#0F1E46}.btn-w:hover{background:#DCE6FF}
+.btn-ghost{background:transparent}.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-line{background:transparent;color:var(--ink)}.btn-line:hover{background:#fff}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
